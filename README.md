@@ -13,7 +13,8 @@ with the SDK
   chargers have no local API.
 - **Languages:** English, French, German, Spanish (manifest, messages,
   widget, documentation).
-- **Gladys:** 5.1.0 or later (scene triggers, scene actions and widgets).
+- **Gladys:** 5.3.0 or later (catalog countries, scene triggers, scene
+  actions and widgets).
 
 User documentation: [English](docs/en.md) · [Français](docs/fr.md) ·
 [Deutsch](docs/de.md) · [Español](docs/es.md).
