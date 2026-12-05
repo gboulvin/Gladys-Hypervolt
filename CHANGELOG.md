@@ -10,6 +10,8 @@ the notes of the version's GitHub Release.
 
 ## [Unreleased]
 
+## [1.1.0] - 2026-12-05
+
 ### Changed
 
 - Declared for the United Kingdom only (`countries: ["GB"]`): the Gladys catalog
@@ -39,5 +41,6 @@ the notes of the version's GitHub Release.
 - English, French, German and Spanish translations, and user documentation
   in the four languages.
 
-[Unreleased]: https://github.com/gboulvin/Gladys-Hypervolt/compare/v1.0.1...HEAD
+[Unreleased]: https://github.com/gboulvin/Gladys-Hypervolt/compare/v1.1.0...HEAD
+[1.1.0]: https://github.com/gboulvin/Gladys-Hypervolt/compare/v1.0.1...v1.1.0
 [1.0.1]: https://github.com/gboulvin/Gladys-Hypervolt/releases/tag/v1.0.1
